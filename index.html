@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Masterclass: Pure HTML Showcase</title>
+  <meta name="description"
+    content="A comprehensive demonstration of pure HTML5 tags, layout elements, forms, tables, and media elements with zero CSS and zero JavaScript.">
+</head>
+
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>HTML Masterclass: Pure HTML Showcase</h1>
+    <p><em>Demonstrating all standard HTML elements using pure native markup.</em></p>
+    <nav>
+      <ul>
+        <li><a href="#semantics">Document Structure &amp; Semantics</a></li>
+        <li><a href="#typography">Text Formatting &amp; Inline Elements</a></li>
+        <li><a href="#lists">Lists &amp; Definitions</a></li>
+        <li><a href="#tables">Data Tables</a></li>
+        <li><a href="#forms">Interactive Form Elements</a></li>
+        <li><a href="#interactive">Native Interactive Elements</a></li>
+        <li><a href="#media">Embedded Media &amp; Visuals</a></li>
+        <li><a href="about.html">About Page (Multi-page Link)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- Section 1: Semantics -->
+    <section id="semantics">
+      <h2>1. Document Structure &amp; Semantics</h2>
+      <p>Semantic HTML tags convey meaning about the content contained within them to browsers, screen readers, and
+        search engines.</p>
+
+      <article>
+        <h3>Semantic Article Element (&lt;article&gt;)</h3>
+        <p>This is an independent, self-contained block of content. Articles can represent blog posts, forum posts, or
+          news stories.</p>
+      </article>
+
+      <aside>
+        <h3>Sidebar Content (&lt;aside&gt;)</h3>
+        <p>The aside tag represents content indirectly related to the main article, such as sidebars, callout boxes, or
+          advertising.</p>
+      </aside>
+    </section>
+
+    <hr>
+
+    <!-- Section 2: Typography & Formatting -->
+    <section id="typography">
+      <h2>2. Text Formatting &amp; Inline Elements</h2>
+      <p>HTML provides a rich set of tags to format inline text logically and semantically:</p>
+
+      <p>Heading Hierarchy:</p>
+      <h1>Heading Level 1 (&lt;h1&gt;)</h1>
+      <h2>Heading Level 2 (&lt;h2&gt;)</h2>
+      <h3>Heading Level 3 (&lt;h3&gt;)</h3>
+      <h4>Heading Level 4 (&lt;h4&gt;)</h4>
+      <h5>Heading Level 5 (&lt;h5&gt;)</h5>
+      <h6>Heading Level 6 (&lt;h6&gt;)</h6>
+
+      <p>Inline Styling Elements:</p>
+      <p>
+        This text includes <strong>strong importance (&lt;strong&gt;)</strong>, <em>emphasized text (&lt;em&gt;)</em>,
+        <mark>marked/highlighted text (&lt;mark&gt;)</mark>, <small>smaller text (&lt;small&gt;)</small>, <del>deleted
+          text (&lt;del&gt;)</del>, <ins>inserted text (&lt;ins&gt;)</ins>, <sub>subscript (&lt;sub&gt;)</sub>, and
+        <sup>superscript (&lt;sup&gt;)</sup>.
+      </p>
+
+      <p>Technical &amp; Reference Elements:</p>
+      <p>
+        Abbreviation: <abbr title="HyperText Markup Language">HTML</abbr><br>
+        Definition term: <dfn title="Document Object Model">DOM</dfn><br>
+        Keyboard shortcut: Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.<br>
+        Machine-readable Date/Time: <time datetime="2026-08-07">August 7, 2026</time>
+      </p>
+
+      <h3>Quotations &amp; Code Blocks</h3>
+      <p>Short inline quotation: <q cite="https://w3.org">HTML is the standard markup language for Web pages.</q></p>
+
+      <p>Block quotation:</p>
+      <blockquote cite="https://html.spec.whatwg.org/">
+        "HTML is the fundamental building block of the Web. It defines the meaning and structure of web content."
+        <br>
+        &mdash; <cite>WHATWG HTML Specification</cite>
+      </blockquote>
+
+      <p>Preformatted Code Block (&lt;pre&gt; and &lt;code&gt;):</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Sample Document&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <hr>
+
+    <!-- Section 3: Lists -->
+    <section id="lists">
+      <h2>3. Lists &amp; Definitions</h2>
+
+      <h3>Unordered List (&lt;ul&gt;)</h3>
+      <ul>
+        <li>HTML5 Semantic Tags</li>
+        <li>Accessible ARIA Roles</li>
+        <li>Native Form Controls</li>
+      </ul>
+
+      <h3>Ordered List (&lt;ol&gt;)</h3>
+      <ol>
+        <li>Draft document structure</li>
+        <li>Write semantic HTML tags</li>
+        <li>Validate markup against W3C standards</li>
+      </ol>
+
+      <h3>Description List (&lt;dl&gt;)</h3>
+      <dl>
+        <dt>&lt;header&gt;</dt>
+        <dd>Represents introductory content or a set of navigational links.</dd>
+
+        <dt>&lt;footer&gt;</dt>
+        <dd>Represents a footer for its nearest sectioning content or sectioning root element.</dd>
+
+        <dt>&lt;main&gt;</dt>
+        <dd>Represents the dominant content of the body of a document.</dd>
+      </dl>
+    </section>
+
+    <hr>
+
+    <!-- Section 4: Tables -->
+    <section id="tables">
+      <h2>4. Data Tables (&lt;table&gt;)</h2>
+      <p>Tables structure complex tabular data with captions, headers, bodies, and footers.</p>
+
+      <table border="1">
+        <caption>HTML Tag Compatibility &amp; Category Table</caption>
+        <thead>
+          <tr>
+            <th>Tag Name</th>
+            <th>Category</th>
+            <th>Introduced In</th>
+            <th>Global Attributes Support</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>&lt;article&gt;</code></td>
+            <td>Structural</td>
+            <td>HTML5</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td><code>&lt;dialog&gt;</code></td>
+            <td>Interactive UI</td>
+            <td>HTML5.2</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td><code>&lt;meter&gt;</code></td>
+            <td>Form Indicator</td>
+            <td>HTML5</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td><code>&lt;picture&gt;</code></td>
+            <td>Media Embed</td>
+            <td>HTML5</td>
+            <td>Yes</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">Total tags listed above: 4</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Section 5: Forms -->
+    <section id="forms">
+      <h2>5. Interactive Form Elements (&lt;form&gt;)</h2>
+      <p>Demonstrating input types, fieldsets, datalists, and selection controls.</p>
+
+      <form action="#" method="get">
+        <fieldset>
+          <legend>User Account Information</legend>
+
+          <p>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="John" required>
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          </p>
+
+          <p>
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass" required minlength="6">
+          </p>
+
+          <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+          </p>
+
+          <p>
+            <label for="time">Preferred Contact Time:</label><br>
+            <input type="time" id="time" name="time">
+          </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Preferences &amp; Selections</legend>
+
+          <p>
+            <label for="favcolor">Favorite Color:</label><br>
+            <input type="color" id="favcolor" name="favcolor" value="#0055ff">
+          </p>
+
+          <p>
+            <label for="skill">Skill Level (Range 1-10):</label><br>
+            <input type="range" id="skill" name="skill" min="1" max="10" value="7">
+          </p>
+
+          <p>
+            <label for="ide">Preferred Text Editor (Datalist):</label><br>
+            <input list="editors" id="ide" name="ide" placeholder="Start typing...">
+            <datalist id="editors">
+              <option value="VS Code"></option>
+              <option value="Sublime Text"></option>
+              <option value="Vim"></option>
+              <option value="Notepad++"></option>
+              <option value="WebStorm"></option>
+            </datalist>
+          </p>
+
+          <p>
+            <label for="country">Country of Residence:</label><br>
+            <select id="country" name="country">
+              <optgroup label="North America">
+                <option value="us">United States</option>
+                <option value="ca">Canada</option>
+              </optgroup>
+              <optgroup label="Europe">
+                <option value="uk">United Kingdom</option>
+                <option value="de">Germany</option>
+                <option value="fr">France</option>
+              </optgroup>
+            </select>
+          </p>
+
+          <p>Subscription Tier (Radio Buttons):</p>
+          <p>
+            <input type="radio" id="tier1" name="tier" value="free" checked>
+            <label for="tier1">Free Tier</label><br>
+
+            <input type="radio" id="tier2" name="tier" value="pro">
+            <label for="tier2">Pro Tier</label>
+          </p>
+
+          <p>Notification Preferences (Checkboxes):</p>
+          <p>
+            <input type="checkbox" id="notify1" name="notify" value="email" checked>
+            <label for="notify1">Email Newsletter</label><br>
+
+            <input type="checkbox" id="notify2" name="notify" value="sms">
+            <label for="notify2">SMS Alerts</label>
+          </p>
+
+          <p>
+            <label for="comments">Additional Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Type comments here..."></textarea>
+          </p>
+
+          <p>
+            <label for="file">Upload Profile Picture:</label><br>
+            <input type="file" id="file" name="file">
+          </p>
+        </fieldset>
+
+        <br>
+
+        <p>
+          <input type="submit" value="Submit Form">
+          <input type="reset" value="Reset Form">
+          <button type="button">Plain Button</button>
+        </p>
+      </form>
+    </section>
+
+    <hr>
+
+    <!-- Section 6: Native Interactive Elements -->
+    <section id="interactive">
+      <h2>6. Native Interactive Elements</h2>
+
+      <h3>Collapsible Section (&lt;details&gt; and &lt;summary&gt;)</h3>
+      <details>
+        <summary>Click here to expand/collapse detailed explanation</summary>
+        <p>The <code>&lt;details&gt;</code> tag creates an interactive disclosure widget that the user can open and
+          close. The <code>&lt;summary&gt;</code> tag specifies a visible heading for the widget.</p>
+      </details>
+
+      <details open>
+        <summary>Click here to toggle second section (open by default)</summary>
+        <p>This details block has the <code>open</code> attribute set, meaning it is expanded upon initial page render.
+        </p>
+      </details>
+
+      <h3>Native Progress Bar (&lt;progress&gt;)</h3>
+      <p>
+        Task Completion Status:
+        <progress value="70" max="100">70%</progress> (70%)
+      </p>
+
+      <h3>Native Gauge Meter (&lt;meter&gt;)</h3>
+      <p>
+        Storage Space Used:
+        <meter value="0.6">60%</meter> (60%)
+      </p>
+      <p>
+        High Usage Meter:
+        <meter min="0" max="100" low="30" high="80" optimum="20" value="85">85%</meter> (85%)
+      </p>
+
+      <h3>Native Dialog Overlay (&lt;dialog&gt;)</h3>
+      <dialog open>
+        <h3>Native HTML Dialog Modal</h3>
+        <p>This is a native <code>&lt;dialog&gt;</code> element with the <code>open</code> attribute enabled.</p>
+      </dialog>
+    </section>
+
+    <hr>
+
+    <!-- Section 7: Media & Embeds -->
+    <section id="media">
+      <h2>7. Embedded Media &amp; Visuals</h2>
+
+      <h3>Image with Caption (&lt;figure&gt; and &lt;figcaption&gt;)</h3>
+      <figure>
+        <img src="images/banner.jpg" alt="HTML Odyssey Banner" width="400">
+        <figcaption>Figure 1: Project Header Visual Asset.</figcaption>
+      </figure>
+
+      <h3>Responsive Picture (&lt;picture&gt;)</h3>
+      <picture>
+        <source media="(max-width: 600px)" srcset="images/logo.png">
+        <img src="images/background.png" alt="Fallback Background" width="300">
+      </picture>
+
+      <h3>Audio Element (&lt;audio&gt;)</h3>
+      <p>Sample Audio Track:</p>
+      <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+      </audio>
+
+      <h3>Video Element (&lt;video&gt;)</h3>
+      <p>Sample Video Player:</p>
+      <video controls width="400" poster="images/banner.jpg">
+        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+          type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h3>Inline Vector SVG Graphics (&lt;svg&gt;)</h3>
+      <svg width="200" height="100" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="100" fill="#e0e0e0" stroke="#000" stroke-width="2" />
+        <circle cx="100" cy="50" r="35" fill="#0055ff" />
+        <text x="100" y="55" font-size="14" text-anchor="middle" fill="#ffffff">Pure SVG</text>
+      </svg>
+
+      <h3>Embedded Iframe (&lt;iframe&gt;)</h3>
+      <p>Iframe embedding the about page:</p>
+      <iframe src="about.html" width="400" height="200" title="About Page Embedded Frame"></iframe>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 HTML Masterclass Showcase. Created with <strong>Pure HTML5 only</strong>.</p>
+    <address>
+      Written by Antigravity Pair Programmer<br>
+      Web Development Masterclass Series
+    </address>
+  </footer>
+</body>
+
+</html>
